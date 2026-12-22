@@ -1,0 +1,7 @@
+Prospective controlled training composition test. 19 Dec 2026 Istanbul.
+S01. Same four features, original base scaling and original class weights, cutoff logit > 0. Compare base versus addition of 371 local service rows. Control: 20 seeded sets of 371 source training negatives with replacement. All 22 models must agree on all 6158 held-out decisions. No model changes. Freeze before collecting 240 new loopback HTTP/3 connections with ordinary synthetic exchanges only, 60 per body size stratum. No role comparison or detection claim. Record server datagram events including handshake through 100ms drain. Validity as in collect.py. No replacement. Require at least 57 valid per stratum. Primary: base positive / local negative on >=90% of planned connections overall and >=80% of each stratum. Secondary: each control differs from base on <=10% of valid connections. Exact reversal on all 240 reported separately. Descriptive operational criteria only. Failure of validity gate is inconclusive. No pooling. Same platform, same lab, fresh measurements. No external preregistration.
+8674ab92dabaa4576640342435e7d516ab4aa8fb0ec180c0b8fb7c88cfdea33d  plan.json
+05894326adbbbcbdbf195b9ccec7a708bd07dbe5990d6d18f2fe1336bf50c2d8  models.json
+245e5edba1a042229e8597e0ba5126d2d6d8ff8c5ca88f288f3f6e9c6c3086d1  frozen_features.py
+751f49d0fb58ba13b95d80087e4f307a14b8e993a1f721a02362a5f6768b66d5  collect.py
+7ded43f8fb16f61e5fdcb543436af5928722943b4fcd38de5b2cf61f8b610824  lock.py

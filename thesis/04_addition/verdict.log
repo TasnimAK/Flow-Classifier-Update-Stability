@@ -1,0 +1,13 @@
+plan.json: OK
+models.json: OK
+frozen_features.py: OK
+collect.py: OK
+lock.py: OK
+QUIC_Training_Plan.txt: OK
+events.jsonl: OK
+environment.json: OK
+collect.py: OK
+QUIC_Training_Plan.txt: OK
+{'large': [60, 52, 0, 52, 0], 'medium': [60, 60, 0, 60, 0], 'short': [60, 60, 0, 60, 0], 'varied': [60, 58, 0, 58, 0]} [240, 230, 0, 230, 0] {'source00': 8, 'source01': 4, 'source02': 0, 'source03': 5, 'source04': 0, 'source05': 4, 'source06': 0, 'source07': 0, 'source08': 0, 'source09': 5, 'source10': 0, 'source11': 8, 'source12': 0, 'source13': 4, 'source14': 0, 'source15': 0, 'source16': 2, 'source17': 0, 'source18': 4, 'source19': 4}
+eligible True primary True secondary True exact False
+base_min -4.92936130357676 local_max -10.259175544161115 rest_positive 233

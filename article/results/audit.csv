@@ -1,0 +1,5 @@
+feature,changed,exact_counter_matches
+bidirectional_rate_gate,252,bidirectional
+bidirectional_byte_gate,371,bytes_fwd
+ratio_conflict_packet_byte,371,bytes_fwd
+granularity_asymmetry_rev,252,bytes_rev

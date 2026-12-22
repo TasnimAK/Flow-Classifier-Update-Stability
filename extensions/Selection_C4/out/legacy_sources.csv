@@ -1,0 +1,17 @@
+design,src,model,rule,accepted,withLoss,lost,gain,netFP
+pooled,UNSW,LR,B,78.0,5.0,9.0,2.0,3.0
+pooled,UNSW,LR,Top,0.0,0.0,0.0,0.0,0.0
+pooled,UNSW,RF,B,0.0,0.0,0.0,0.0,0.0
+pooled,UNSW,RF,Top,0.0,0.0,0.0,0.0,0.0
+pooled,USTC,LR,B,3.0,3.0,206.0,552.0,9.0
+pooled,USTC,LR,Top,81.0,21.0,1485.0,23390.0,8133.0
+pooled,USTC,RF,B,0.0,0.0,0.0,0.0,0.0
+pooled,USTC,RF,Top,0.0,0.0,0.0,0.0,0.0
+fixed,UNSW,LR,B,78.0,5.0,9.0,2.0,3.0
+fixed,UNSW,LR,Top,77.99999999999999,5.0,9.0,2.6,8.142857142857142
+fixed,UNSW,RF,B,0.0,0.0,0.0,0.0,0.0
+fixed,UNSW,RF,Top,0.0,0.0,0.0,0.0,0.0
+fixed,USTC,LR,B,3.0,3.0,206.0,552.0,9.0
+fixed,USTC,LR,Top,3.0,3.0,206.0,552.0,9.0
+fixed,USTC,RF,B,0.0,0.0,0.0,0.0,0.0
+fixed,USTC,RF,Top,0.0,0.0,0.0,0.0,0.0

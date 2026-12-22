@@ -1,0 +1,6 @@
+Exploratory extension, 21 December 2026. No tuning and no independent preregistration.
+Historical CESNET pairs, dates, three daily test sets and nested 300/371/400/500 prefixes.
+Sources USTC S01 and UNSW UDP. Algorithms LR, RF, CART, Extra, HGB, LinearSVC.
+Primary comparison, common seed 42 for all six. RF repeats with seeds 91 and 183 for compatibility with prior sensitivity; archived P results available for LR and RF.
+P = forward/reverse counts plus duration. F = Project4 computed after crossing paired directional counts, duration, and byte counters (2x2x2), L/H are the two byte levels. Matched observations A at L and D at H; all other corners may be artificial. Avoid assuming joint feasibility.
+For each level: absolute packet contrasts averaged across durations, absolute duration contrasts averaged across counts. F summary: equal mean over byte levels. Keep level results separately. Count ties, reversals, positive differences. Compare changed decision rates vs source model. No security correctness labels. Hold weights, scaling, thresholds and seed fixed within contrasts. Common mask per source across P and F, filtering exact feature overlap with training, additions and earlier days. Use no test rows for fitting. No independent-replication inference.

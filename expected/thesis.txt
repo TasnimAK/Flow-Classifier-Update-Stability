@@ -1,0 +1,13 @@
+PASS C1 P MAE (source, net, paired) 28.887336 1.115572 1.11626
+PASS C1 F MAE (source, net, paired) 58.395288 0.582461 0.582461
+PASS C1 USTC RF short/long 14.97 87.18
+PASS C2 USTC counts then durations 70.44 71.9 -0.04 1.41
+PASS C2 UNSW counts then durations 67.9 68.78 -0.02 0.86
+PASS C3 ctu improved / also lost 22 16
+PASS C3 ton improved / also lost 3 3
+PASS C3 CTU N pre post lost gained 148437 3717 7107 442 3832
+PASS C3 loss bounds 161 3369
+PASS C3 CTU false positives 1714 2604
+PASS C4 top accepted withloss withgain lost gain netFP 81 21 49 1485 23390 8133
+PASS C4 track accepted withloss withgain lost gain netFP 81 8 5 215 554 12
+PASS C4 folds with fewer losses 4

@@ -1,0 +1,18 @@
+import pandas as pd,numpy as np
+d=pd.read_csv('bounds.csv')
+k='src rep model day arm n'.split()
+d=d[d.target.str.startswith(('ctu','ton')) & (d.y==1)].copy()
+d['site']=d.target.str[:3]
+z=d.groupby(k+['site'])[['N','pre','post','new','fixed','lb','ub']].sum().reset_index()
+assert (z.post-z.pre==z.fixed-z.new).all()
+z['lostshare']=100*z.new/z.pre.replace(0,np.nan)
+z['hidden']=(z.post>z.pre)&(z.new>0)
+z.to_csv('retention.csv',index=False)
+a=z.query('arm!="control"')
+print(a.groupby(['site','src','model']).agg(count=('new','size'),hidden=('hidden','sum'),improve=('pre',lambda g:(g<a.loc[g.index,'post']).sum())))
+print(a.query('src=="USTC" and model=="LR" and arm=="long" and n==371').to_string(index=False))
+t=pd.read_csv('mechanism.csv')
+r=t.assign(p=t.changed/t.N*100).pivot(index=['src','seed','day','test'],columns=['count','duration'],values='p')
+s=pd.DataFrame(dict(count_short_time=r[1,0]-r[0,0],count_long_time=r[1,1]-r[0,1],time_short_count=r[0,1]-r[0,0],time_long_count=r[1,1]-r[1,0],interaction=r[1,1]-r[1,0]-r[0,1]+r[0,0],full=r[1,1]-r[0,0]))
+s.to_csv('contrasts.csv')
+for name,q in s.groupby(level=0):print(name,q.agg(['min','mean','max']).T)

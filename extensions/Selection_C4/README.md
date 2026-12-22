@@ -1,0 +1,24 @@
+# Thesis Tasnim | C4 controlled update selection
+Arabic study report is supplied separately. Retrospective analysis. The baseline trial results were known before this extension. The local plan hash is an integrity check, not a public preregistration.
+
+## Reproduction
+Use Linux x86-64, Python 3.12, bash, curl, sha256sum, cmp and pip. Run from the extracted directory. Do not disable assertions.
+    
+    python3.12 -m venv ../c4env
+    source ../c4env/bin/activate
+    python -m pip install -r requirements.txt
+    bash run.sh
+    bash run.sh --refit
+
+The first mode checks the manifest and reproduces all policy CSVs from counts offline. verify.py uses a second implementation of the main selection rules with exact rational ties. The second mode also downloads the source data, verifies SHA256, rebuilds train and update samples, trains and scores all models, and compares CSVs byte for byte. Allow 15 GB temporary space, 8 GB RAM and seven worker processes. A temporary folder remains at the printed path. Network availability, upstream licenses, CPU, libraries and floating-point operations matter. Investigate discrepancies before using any rerun. No third-party packet captures or raw third-party downloads in this package. Source counters and reconstruction routines carried over from the project kit, retain their original terms. See manifest.tsv (CTU and ToN), selection/manifest.tsv (CESNET), independent/fetch.sh (UNSW mirror, testing.csv is the larger training split), article/ (USTC S01 reconstruction). CTU capture 52 is ctu.csv. Cleaning in prep.py retains UDP Normal/Botnet only for CTU, UDP labels for ToN, nonnegative duration and packet counts and positive total packets. P uses two packet directions and seconds. F uses gate-weighted packets and bytes, ratio conflict and reverse granularity. CTU SrcBytes/DstBytes and ToN src_bytes/dst_bytes as reported, byte semantics may differ. See fit.py. No real QUIC C2 sensitivity claims.
+
+## Key files
+- inputs/bounds.csv is the prior project reference. fit.py checks all eligible P LR/RF archived rows against the refit. policy.py reproduces pooled legacy rows in legacy.csv for context only.
+- out/counts.csv contains one row per update, test capture, class. N is sample count. pre and post count alerts. down and up count transitions. For class 1 these are losses and gains. For class 0 up minus down gives net FP change.
+- out/weights.csv contains one row per candidate and held dataset within each pool. day 0/1/2 = Oct 31, Nov 1/2, 2022. short/long denote packet groups below 12 and at least 12. n is addition size. v indicates validation sums over other CTU captures. ToN never enters validation. A accepts all positive validation net TP, B also requires zero losses, Top takes K highest validation net TP among A, K is B count in that exact fold. Random gives analytical expectation of K uniformly from A. Best and Safe take a single highest net among A and B respectively. Allow1 and Allow5 allow up to 1 or 5 validation losses with positive net. Guard also requires nonincreasing FP along with B. No eligibility means no change. Fractional weights split ties uniformly. No choices based on test metrics.
+- out/folds.csv reports weighted outcomes, withLoss and withGain may overlap. changed is half the absolute weight difference between B and Top summed over candidates. singleChanged compares Safe and Best only when both can act. eligible and safe are validation counts. fpRise counts opportunities with positive netFP. coverage.csv distinguishes no B acceptance, some A eligibility, alternatives, and actual differences.
+- summary, captures, by_base, by_source, by_model, by_rep group results separately. exclude_one removes one held outcome from CTU reporting only, without refitting. Pool 36 contains all 18 primary candidates plus 18 additions. Never add pools together. Different folds and candidates reuse test flows, so totals are exposures, not unique incidents. No claims of independence, host separation or prospective effectiveness.
+
+Additional descriptive decomposition after fitting: diagnostics.py separates both-eligible, only-unconstrained and neither in single_split.csv, compares actual policy weights and reports differences (ranking minus retention) by base and capture. No thresholds were selected based on this breakdown. delta_src.csv groups by source, representation and classifier. Pooled historical top counts are not a fixed-model comparison. Arabic labels and interpretation are in the accompanying report.
+
+The integrated copy adds linkage.py to verify input identity, recover pooled versus within-base selections (legacy_sources.csv), and reconstruct example42.csv. Run bash reproduce.sh c4 from the repository root, or add --refit to download and train. Logs in this directory record the reference run.

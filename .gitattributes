@@ -1,0 +1,4 @@
+* -text
+*.zip binary
+*.gz binary
+*.joblib binary

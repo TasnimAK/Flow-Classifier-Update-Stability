@@ -1,0 +1,12 @@
+Thesis Tasnim, prospective local protocol, Dec 19 2026 Istanbul. No public preregistration.
+Primary S01 locked logistic refits. Original training scaler, weights and cutoff z>0. Base versus 371 local service records. Each representation separately compared against 20 same-size source resamples as in prior study. No filtering for agreement. Do not use new observations for fitting. Target is change of decision, not accuracy or malware detection.
+Project4, Raw6, Total3 (totals and duration), QUIC5 (five available directional flow statistics), Volume8 (adapted volume family, rates zero at zero duration). Volume8floor is sensitivity only, rate denominator at least one microsecond. Common UDP payload byte definition, first direction recorded. No published classifier replicated.
+240 NEW synthetic ordinary HTTP/3 sessions over loopback, 4 body size strata, same schedule distribution as previous 240 but new seed. Require >=57 valid per stratum, no replacement. Strong replication per representation: ZERO internal S01 changes AND base positive to local negative on >=216/240 and >=48/60 per stratum AND each resample changes <=10% of valid decisions. Same thresholds for all. Report both directions, internal balanced accuracy, all counts including failures. Disagreement beyond Project4 requires one primary alternative meeting all criteria. Also report any partial changes, no relabeling as success. Scores on earlier 240 service connections and other 13 overlapping splits are secondary only. Descriptive laboratory checks, no population or independence claims.
+6c3fc155dcd843a729602f1573e00dec1a77f8e08a506f0b20b1e6666ebc44cc  plan.json
+8b8cc6ec610ab122636a35ffe2fc5fff0add44b6c5b3893195c3d1577d59797e  models.json
+e1eabd43f0c528b011188f5e62943117e107dfc643a42c1bab67f6f7311bf21d  internal.csv
+5e15cf17a8b4c145469bd8268d3900e64ea40ab6820abfc5827d34d4b5189f10  features.py
+245e5edba1a042229e8597e0ba5126d2d6d8ff8c5ca88f288f3f6e9c6c3086d1  frozen_features.py
+4341d29ccc32c74c7201a42389f9df7af60e856a5d6b36efb6f219b2e4eae0c5  freeze.py
+4d764b151ee5a1984c417899a2bc84e16fe75f228d47f7ec1c8dba15431be9b7  seed.py
+4ab0fb99f49c64805c818acd84636217a2287123a074e454ce3374e1c5f57c25  collect.py

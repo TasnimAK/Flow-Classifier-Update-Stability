@@ -1,0 +1,70 @@
+CESNET daily alert counts
+          RF4  RFraw  LR4  LRraw
+day                             
+20221107  255    483    0      4
+20221108  225    491    1      4
+20221109  256    438    1      4
+20221110  211    434    2      3
+20221111  241    484    0      1
+20221112  322    550    0      2
+20221113  278    500    0      3
+RF4 RFraw rows first model, columns second model
+RFraw     0     1
+RF4              
+0      3288  1924
+1       332  1456
+RF4 LR4 rows first model, columns second model
+LR4     0  1
+RF4         
+0    5212  0
+1    1784  4
+LR4 LRraw rows first model, columns second model
+LRraw     0   1
+LR4            
+0      6978  18
+1         1   3
+RF4 sessions with alerts, by assigned role
+window                full  any_check
+family         label                 
+interleaved    0         0          0
+               1         1          1
+sinusoidal     0         0          0
+               1         0          0
+two_stage      0         0          1
+               1         0          0
+unequal_bursts 0         1          2
+               1         1          1
+LR4 sessions with alerts, by assigned role
+window                full  any_check
+family         label                 
+interleaved    0         0          0
+               1         0          0
+sinusoidal     0         0          0
+               1         0          0
+two_stage      0         0          0
+               1         0          0
+unequal_bursts 0         0          0
+               1         0          0
+RFraw sessions with alerts, by assigned role
+window                full  any_check
+family         label                 
+interleaved    0         0          1
+               1         0          0
+sinusoidal     0         0          2
+               1         0          0
+two_stage      0         0          0
+               1         0          0
+unequal_bursts 0         0          0
+               1         0          0
+LRraw sessions with alerts, by assigned role
+window                full  any_check
+family         label                 
+interleaved    0         0          0
+               1         0          0
+sinusoidal     0         0          0
+               1         0          0
+two_stage      0         0          0
+               1         0          0
+unequal_bursts 0         1          1
+               1         0          0
+PASS: paired summaries

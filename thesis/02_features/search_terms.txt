@@ -1,0 +1,47 @@
+Targeted search on 19 December 2026. Selected query strings from the search records. Search hits are not necessarily eligible references. No exhaustive coverage claimed. Two further full-text references were checked in the private project PDFs for Kapustin et al. and Hong et al.
+"USTC-TFC2016" bias "FTP" "MySQL" UDP traffic dataset problems artifact classification DNS packet flows
+"USTC-TFC2016" "bias" dataset classification spurious correlations sampling data leakage timestamps network traffic Krupski
+"USTC-TFC2016" "flow duration" malware benign accuracy individual features decision tree classifier UDP
+"USTC-TFC2016" leave one malware family out unseen application generalization encrypted traffic malware flow bias
+"USTC-TFC2016" issues dataset labeling problems benign malware flows traffic dataset artifacts DNS UDP critique
+network intrusion detection spurious features simple rules robustness flow duration artifacts dataset leave one attack out biased features peer reviewed bias shortcut detection
+network intrusion detection trivial classifiers single feature threshold decision stump dataset shortcut dataset leakage feature analysis benchmark flow time
+encrypted traffic malware detection cross dataset unseen families evaluation benign malware captured bias dataset shortcuts "generalization" flow features
+encrypted traffic shortcut learning traffic analysis dataset bias feature leakage hidden biases QUIC flow generalization spurious 2026
+malware C2 detection flow statistics matched benign controls confounding transfer leave family out generalization C2 network dataset classifier false correlations
+"QUIC" "C2" detection generalization false positives machine learning Kapustin Hong QUIC detection dataset 2026
+"ShortcutCatcher" QUIC shortcut time duration flow features datasets pdf temporal network traffic
+"USTC-TFC2016" shortcuts "USTC" BiasSeeker malware duration flow packet feature shortcut dataset attack labels bias
+"USTC-TFC2016" "bias" encrypted traffic generalization data leakage timestamps anonymization flow "artifacts" label passive
+"Bad Design Smells" attack dataset duration separation trivial one feature benchmark network intrusion
+QUIC C2 "detection" machine learning QUIC beaconing traffic characterization behavior QUIC C2 published 2026 evaluation model -site:github.com
+"predictive multiplicity" network intrusion detection disagreement network traffic classification Rashomon malware network classifiers
+underspecification "network intrusion detection" predictive multiplicity classifiers out of distribution disagreement shortcut data sets traffic security
+"predictive multiplicity" classifiers distribution shift "disagreement" machine learning exact alternatives out-of-distribution models
+underspecification D’Amour empirical examples similar accuracy different behavior stress tests models JMLR
+encrypted network traffic classification QUIC drift "shortcut" flow duration covariate shift unseen applications bias network packet count cross environment evaluation
+network intrusion detection "decision stump" single feature duration bias dataset evaluation unseen attack generalization labels
+"Bad Design Smells in Benchmark NIDS Datasets" authors 10.1109 2024
+"Flow-based detection and proxy-based evasion" authors ACM doi
+"Machine Learning in Network Intrusion Detection: A Cross-Dataset Generalization Study" Cantone exact datasets
+"The Sweet Danger of Sugar" authors doi per-flow
+network intrusion dataset "single feature" "dataset" shortcut group holdout generalization attack leakage duration feature 2026 "traffic"
+"Beyond Predictive Utility" "Horng" intrusion multiplicity DOI 094436
+"Shortcut in Generalization" "USTC" traffic classification evaluation protocols Qiming Yu cross partition sharing 2026
+"predictive multiplicity" distribution shift out of distribution disagreement classifiers domain generalization shortcut empirical models agreement unseen environments
+"USTC-TFC2016" benchmark bias duration "FTP" source UDP generation network classification time flow shortcut leakage "USTC-TFC" dataset pitfalls
+"USTC-TFC2016" malicious traffic "duration" bias UDP flow leakage "benign" traffic USTC feature labels critical dataset audit
+"Bias in the Shadows" "BiasSeeker" conference ACM IEEE USENIX doi encrypted network traffic classification 2026
+"Shortcut in Generalization" traffic "Qiming" accepted conference 10.1145 publication
+"Beyond Predictive Utility" "Horng" "Lo" DOI TechScience 2026 predicting multiplicity disagreement cross-dataset field accuracy
+"Flow-based Detection and Proxy-based Evasion" 2020  pages 10.1145/3411508.3421379 authors pp
+"flow-based detection and proxy-based evasion" "10.1145" pages 2020 Novo
+"USTC-TFC" "flow duration" capture bias traffic labeling features DNS shortcut encrypted traffic classification problems benchmarking generalization
+"C2" "QUIC" detection "generalization" statistical features "Merlin" C2 behavioral classification false positive testing cross protocol encrypted command control thesis research
+"QUIC" encrypted traffic "shortcuts" generalization duration source labels CESNET feature evaluation biases classifiers flow statistics USTC non-decrypting
+"intrusion detection" multiplicity predictive disagreement dataset shift benchmarks intrusion predictors "Rashomon" malware label shift attacks 2026 deep
+"malware" command and control traffic encrypted data bias trained classifiers same sandbox generalization negative controls benign data network bias encrypted malware traffic confounders
+network malware traffic detection "leave-one-family-out" flows malware family split dataset bias infected traffic USTC malware classification
+held-out "benign" "families" encrypted malware traffic classification unseen family detection cross environment generalization studies network flows
+"cross-dataset" "duration" feature importance errors intrusion detection "benign" Cantone CSE CIC explainable cross domain
+"USTC" "UDP" "TFC2016" DNS FTP MySQL layer protocols normal data collection address PCAP original malware Wang data generated simulated tools

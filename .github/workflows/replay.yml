@@ -1,0 +1,17 @@
+name: Article replay
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10.19'
+      - run: sha256sum -c MANIFEST.sha256
+      - run: python -m pip install -r article/requirements.txt
+      - run: bash check.sh --refit

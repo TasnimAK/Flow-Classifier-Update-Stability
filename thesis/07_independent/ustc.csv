@@ -1,0 +1,9 @@
+model,sample,N,before,after,changed
+RF,source,6158,11,11,0
+RF,U,240,240,51,189
+RF,C,240,240,50,190
+RF,T,240,240,52,188
+LR,source,6158,11,11,0
+LR,U,240,229,0,229
+LR,C,240,234,0,234
+LR,T,240,230,0,230

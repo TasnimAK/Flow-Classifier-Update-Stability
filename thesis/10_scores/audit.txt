@@ -1,0 +1,51 @@
+     source model cohort  cut     N  base  local  change  down  up  abs_gt_001  mean_abs
+       algo    LR      C  0.4   240   234      0     234   234   0         240  0.924718
+       algo    LR      C  0.5   240   234      0     234   234   0         240  0.924718
+       algo    LR      C  0.6   240   233      0     233   233   0         240  0.924718
+       algo    LR source  0.4  6158    11     11       0     0   0           5  0.000269
+       algo    LR source  0.5  6158    11     11       0     0   0           5  0.000269
+       algo    LR source  0.6  6158    11     11       0     0   0           5  0.000269
+       algo    RF      C  0.4   240   240     56     184   184   0         240  0.620542
+       algo    RF      C  0.5   240   240     50     190   190   0         240  0.620542
+       algo    RF      C  0.6   240   138     34     104   104   0         240  0.620542
+       algo    RF source  0.4  6158    11     11       0     0   0        6147  0.023293
+       algo    RF source  0.5  6158    11     11       0     0   0        6147  0.023293
+       algo    RF source  0.6  6158    11     11       0     0   0        6147  0.023293
+independent    LR      C  0.4   240     0      0       0     0   0           1  0.000443
+independent    LR      C  0.5   240     0      0       0     0   0           1  0.000443
+independent    LR      C  0.6   240     0      0       0     0   0           1  0.000443
+independent    LR source  0.4 29418 24891  24897      10     2   8          74  0.004910
+independent    LR source  0.5 29418 24800  24800      24    12  12          74  0.004910
+independent    LR source  0.6 29418 24734  24737       7     2   5          74  0.004910
+independent    RF      C  0.4   240   240     56     184   184   0         240  0.662569
+independent    RF      C  0.5   240   240     52     188   188   0         240  0.662569
+independent    RF      C  0.6   240   240     51     189   189   0         240  0.662569
+independent    RF source  0.4 29418 21397  21366      31    31   0         259  0.001013
+independent    RF source  0.5 29418 21253  21229      24    24   0         259  0.001013
+independent    RF source  0.6 29418 21009  20988      21    21   0         259  0.001013
+n etc 84 43 40 70
+simulated  False  True 
+user                   
+False         60      2
+True           2     56
+base      local   
+0.126667  0.103333    6147
+1.000000  1.000000       8
+          0.996667       3
+Name: count, dtype: int64
+         source model cohort  cut    N  ...  change  down  up  abs_gt_001  mean_abs
+36  independent    RF      U  0.4  240  ...     183   183   0         239  0.661125
+37  independent    RF      U  0.5  240  ...     185   185   0         239  0.661125
+38  independent    RF      U  0.6  240  ...     186   186   0         239  0.661125
+
+[3 rows x 12 columns]
+LR base  local  y
+0     1      1    12
+1     0      0    11
+             1     1
+dtype: int64 fixed 23 lost 1
+RF base  local  y
+1     0      0     6
+             1    18
+dtype: int64 fixed 6 lost 18
+All checks passed. No overlap between the two sets of 24 flipped UNSW IDs.

@@ -1,0 +1,44 @@
+            approve   lost   gain  netTP  netFP
+test  rule                                     
+False A         278   3482  49819  46337  15266
+      B          81    215    554    339     12
+True  A          22  39287   3952 -35335  69749
+      B           6      0      0      0      0
+            approve  lost   gain  netTP  netFP
+test  rule                                    
+ctu   A          22     0      0      0     -5
+      B           6     0      0      0      0
+ctu42 A          22     0  39741  39741    549
+      B           6     0      0      0      3
+ctu43 A          22     0      0      0    148
+      B           6     0      0      0      0
+ctu44 A          22     0     39     39   -301
+      B           6     0      0      0      0
+ctu45 A          22   184   6461   6277     90
+      B           6     0      0      0      0
+ctu46 A          22     0     39     39     -6
+      B           6     0      0      0      0
+ctu47 A          22     0     13     13    119
+      B           6     0      0      0      0
+ctu48 A          22    10      0    -10    -13
+      B           6     0      0      0      0
+ctu49 A          21   415      1   -414   4501
+      B           8     9      1     -8      0
+ctu50 A          18   541   1003    462   1458
+      B           4     0      1      1      0
+ctu51 A          22     0    130    130   8844
+      B           6     0      0      0      0
+ctu53 A          19  2332   2392     60    -31
+      B           9   206    552    346      9
+ctu54 A          22     0      0      0    -87
+      B           6     0      0      0      0
+Matched count random expectation approve       81.000000
+lost        1435.858130
+gain       14017.140655
+netTP      12581.282524
+netFP       4570.709729
+dtype: float64
+CTU decisions with losses or gains       lost  gain
+rule            
+A       58   107
+B        8     5

@@ -1,0 +1,17 @@
+{
+  "nvalid": 240,
+  "invalid": 0,
+  "directional": 240,
+  "share": 1.0,
+  "min_pairs": 20,
+  "full_pairs": 120,
+  "profiles_over_half": 6,
+  "roles_over_half": 2,
+  "result": "PASS",
+  "exact_240": true,
+  "complete_pair_mean": 1.0,
+  "complete_pair_bootstrap": [
+    1.0,
+    1.0
+  ]
+}

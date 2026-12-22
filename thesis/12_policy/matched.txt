@@ -1,0 +1,22 @@
+rule          top  track
+accepted     81.0   81.0
+withloss     21.0    8.0
+withgain     49.0    5.0
+lost       1485.0  215.0
+gain      23390.0  554.0
+netFP      8133.0   12.0
+rule   top  track
+test             
+ctu    0.0    0.0
+ctu42  0.0    0.0
+ctu43  0.0    0.0
+ctu44  0.0    0.0
+ctu45  3.0    0.0
+ctu46  0.0    0.0
+ctu47  0.0    0.0
+ctu48  3.0    0.0
+ctu49  5.0    5.0
+ctu50  1.0    0.0
+ctu51  0.0    0.0
+ctu53  9.0    3.0
+ctu54  0.0    0.0

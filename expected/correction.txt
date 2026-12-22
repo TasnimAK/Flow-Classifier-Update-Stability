@@ -1,0 +1,17 @@
+Changed cells by column [252, 371, 371, 252]
+S01 0 6150
+Superseded Merlin score 0.9566666666666667
+S02 0 6943
+S03 0 6242
+S04 0 7052
+S05 0 6299
+S06 0 138
+S07 1 6163
+S08 1 6952
+S09 37 7293
+S10 25 7803
+S11 0 5
+S12 0 6961
+S13 19 6370
+S14 19 7157
+PASS: historical mapping audit

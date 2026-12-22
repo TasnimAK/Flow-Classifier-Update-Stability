@@ -1,0 +1,13 @@
+group,bin_factor,controls,cells,shared_cells,n0_shared,n1_shared,max_pairs
+USTC,2,duration_seconds,38,5,13099,812,38
+USTC,2,N+B,50,2,13099,6887,6126
+USTC,2,duration_seconds+N+B+gate,337,1,9,770,9
+USTC,4,duration_seconds,21,4,13099,823,49
+USTC,4,N+B,20,2,13099,15103,13099
+USTC,4,duration_seconds+N+B+gate,145,1,9,778,9
+lab_test,2,duration_seconds,2,2,80,80,76
+lab_test,2,N+B,6,5,79,80,71
+lab_test,2,duration_seconds+N+B+gate,10,9,79,80,69
+lab_test,4,duration_seconds,1,1,80,80,80
+lab_test,4,N+B,2,2,80,80,78
+lab_test,4,duration_seconds+N+B+gate,2,2,80,80,78
